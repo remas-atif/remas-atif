@@ -27,3 +27,21 @@ I'm a Computer Engineering and Networks student passionate about technology, pro
 
 ### Let's Connect
 - GitHub: [@remas-atif](https://github.com/remas-atif)
+
+---
+
+## 🛠️ Technologies & Skills
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-Learning-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Computer_Networks-Student-0A66C2?style=for-the-badge" />
+</p>
+
+## 🌱 Areas of Interest
+
+- Computer Engineering
+- Computer Networking
+- Cybersecurity
+- Software Development
+- Database Management
