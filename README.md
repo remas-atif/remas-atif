@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**remas-atif/remas-atif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Remas Atef!
 
-Here are some ideas to get you started:
+### Computer Engineering & Networks Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Computer Engineering and Networks student passionate about technology, programming, and computer networks.
+
+### Technical Interests
+- Computer Networks
+- Python Programming
+- SQL & Databases
+- Cybersecurity
+- Computer Systems
+
+### Currently Learning
+- Python
+- SQL
+- Networking Fundamentals
+
+### My Goals
+- Develop my programming skills
+- Build practical projects
+- Improve my technical knowledge
+- Share my university projects and achievements
+
+### Let's Connect
+- GitHub: [@remas-atif](https://github.com/remas-atif)
